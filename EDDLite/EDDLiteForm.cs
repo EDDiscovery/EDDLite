@@ -544,7 +544,7 @@ namespace EDDLite
 
         private void flowLayoutPanel1_MouseUp(object sender, MouseEventArgs e)
         {
-            OnCaptionMouseDown((Control)sender, e);
+            OnCaptionMouseUp((Control)sender, e);
         }
 
         private void panel_close_Click(object sender, EventArgs e)
